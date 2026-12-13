@@ -92,3 +92,6 @@ Tests:
 cd app && npm test && npm run typecheck
 cd app/src-tauri/core && cargo test --release
 ```
+
+## License
+MIT (see [LICENSE](LICENSE)). Third-party components and their licenses: [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md). Charts by [TradingView Lightweight Charts™](https://www.tradingview.com/lightweight-charts/).
