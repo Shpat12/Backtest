@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Backtest</title>
+    <script>
+      // before the first paint: second window marker, toolbars hidden by the user (per window)
+      var w2 = /[?&]window=charts2\b/.test(location.search);
+      if (w2) document.documentElement.classList.add('charts-win');
+      try {
+        if (localStorage.getItem('trad.toolbars.' + (w2 ? 'charts2' : 'main')) === '0') document.documentElement.classList.add('hide-tb');
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="app">
+      <header id="toolbar"></header>
+      <div id="main">
+        <aside id="drawing-toolbar"></aside>
+        <section id="layout"></section>
+      </div>
+      <footer id="statusbar"></footer>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

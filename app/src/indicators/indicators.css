@@ -1,0 +1,36 @@
+/* legend rows */
+.ind-box { position: absolute; left: 8px; top: 28px; z-index: 3; display: flex; flex-direction: column; align-items: flex-start; pointer-events: none; }
+.ind-row { display: flex; align-items: center; gap: 8px; height: 20px; font-size: 12px; line-height: 20px; color: #d1d4dc; pointer-events: auto;
+  padding: 0 4px 0 0; border-radius: 4px; text-shadow: 0 0 3px #131722, 0 0 3px #131722; white-space: nowrap; }
+.ind-row.sep { position: absolute; left: 8px; top: 6px; z-index: 3; }
+.ind-row.off .ind-name, .ind-row.off .ind-vals { opacity: .45; }
+.ind-row.err .ind-name { color: #f23645; }
+.ind-name { font-weight: 500; color: #d1d4dc; }
+.ind-vals { display: inline-flex; gap: 8px; font-variant-numeric: tabular-nums; }
+.ind-btns { display: none; align-items: center; gap: 0; }
+.ind-row:hover .ind-btns { display: inline-flex; }
+.ind-row:hover { background: rgba(42, 46, 57, .75); }
+.ind-btn { background: none; border: 0; color: #b2b5be; padding: 0 3px; height: 20px; cursor: pointer; display: inline-flex; align-items: center; border-radius: 3px; }
+.ind-btn:hover { color: #fff; background: #363a45; }
+
+/* picker */
+.ind-picker .dlg-foot { display: none; }
+.ind-picker .dlg-body { padding: 0; min-height: 380px; display: flex; flex-direction: column; }
+.ind-picker-body { display: flex; flex-direction: column; }
+.ind-search { width: auto !important; margin: 4px 16px 10px; padding: 9px 12px !important; font-size: 14px; border-radius: 8px; }
+.ind-list { overflow-y: auto; flex: 1; max-height: 52vh; border-top: 1px solid #2a2e39; }
+.ind-group { padding: 12px 20px 4px; font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: #787b86; }
+.ind-item { display: flex; align-items: baseline; gap: 12px; padding: 7px 20px; cursor: pointer; }
+.ind-item:hover { background: #2a2e39; }
+.ind-item-short { width: 64px; flex-shrink: 0; color: #fff; font-weight: 600; }
+.ind-item-name { color: #b2b5be; }
+.ind-item:hover .ind-item-name { color: #fff; }
+.ind-empty { padding: 24px 20px; color: #787b86; }
+.ind-settings .dlg-label { display: flex; align-items: center; }
+
+.ind-box.in-legend { position: static; }
+
+.ind-status:empty { display: none; }
+.ind-status { font-variant-numeric: tabular-nums; }
+.ind-status.pending { color: #b2b5be; }
+.ind-status.err { color: #f23645; cursor: help; }
